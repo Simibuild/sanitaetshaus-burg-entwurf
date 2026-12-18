@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sanitätshaus in Burg bei Magdeburg | Sanitätshaus Burg GmbH</title>
+<meta name="description" content="Sanitätshaus in Burg: Reha-Technik, Orthopädietechnik, Homecare und Medizintechnik. Beratung auch bei Ihnen zu Hause, 24 Stunden Notdienst. Filialen in Burg und Genthin. Jetzt anrufen: 03921 97677-0.">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MedicalBusiness","name":"Sanitätshaus Burg GmbH","telephone":"+49 3921 976770","email":"info@saniburg.de","url":"https://saniburg.de/","foundingDate":"2003-03","address":{"@type":"PostalAddress","streetAddress":"Ahornweg 5","postalCode":"39288","addressLocality":"Burg","addressCountry":"DE"},"areaServed":["Burg","Genthin","Magdeburg","Jerichower Land"],"department":[{"@type":"MedicalBusiness","name":"Filiale Burg","telephone":"+49 3921 636440","address":{"@type":"PostalAddress","streetAddress":"Friedenstraße 51","postalCode":"39288","addressLocality":"Burg","addressCountry":"DE"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Wednesday","Friday"],"opens":"08:00","closes":"15:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Tuesday","opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"08:00","closes":"17:00"}]},{"@type":"MedicalBusiness","name":"Filiale Genthin","telephone":"+49 3933 9489944","email":"genthin@saniburg.de","address":{"@type":"PostalAddress","streetAddress":"Karower Straße 2b","postalCode":"39307","addressLocality":"Genthin","addressCountry":"DE"}}]},{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Kommen Sie auch zu mir nach Hause?","acceptedAnswer":{"@type":"Answer","text":"Ja. Wenn Sie nicht zu uns kommen können, kommen wir zu Ihnen. Wir beraten Sie je nach Bedarf in unseren Filialen oder direkt am Einsatzort. Schwere medizinische Geräte liefern wir nach Hause und gehen die Handhabung mit Ihnen Schritt für Schritt durch."}},
+{"@type":"Question","name":"Übernehmen Sie die Abwicklung mit meiner Krankenkasse?","acceptedAnswer":{"@type":"Answer","text":"Die passenden Produkte finden wir gemeinsam. Gern übernehmen wir dann die Kostenabwicklung mit Ihrer Krankenkasse und stellen bei Bedarf Verordnungsanträge an Ihren Arzt."}},
+{"@type":"Question","name":"Was mache ich bei einem Notfall außerhalb Ihrer Öffnungszeiten?","acceptedAnswer":{"@type":"Answer","text":"Bei Notfällen außerhalb der Geschäftszeiten erreichen Sie unseren 24 Stunden Notdienst unter 0173 636 97 72."}},
+{"@type":"Question","name":"Bieten Sie Schulungen für Hilfsmittel an?","acceptedAnswer":{"@type":"Answer","text":"Ja. Für spezielle Hilfsmittel, etwa zur enteralen Ernährung, bieten wir Schulungen von examinierten Fachkräften an, damit Sie einen sicheren Umgang damit erlernen."}},
+{"@type":"Question","name":"Was ist ein Vital-Check?","acceptedAnswer":{"@type":"Answer","text":"Beim Vital-Check werden Werte wie der Blutdruck ermittelt und ausgewertet. Mehrmals im Jahr finden dazu Aktionstage in unseren Filialen statt, an denen Sie bestimmte Körperwerte kostenfrei prüfen lassen können."}}]}]}</script>
+<style>
+:root{--blau:#18479f;--blau2:#103680;--tinte:#14233f;--hell:#eef3fb;--linie:#d8dfef;--text:#33415c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Figtree,system-ui,sans-serif;font-size:18px;line-height:1.65;color:var(--text);background:#fff}
+h1,h2,h3{font-weight:700;line-height:1.18;margin:0;color:var(--tinte);letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,3.3vw,2.5rem)}h3{font-size:1.2rem}p{margin:0 0 1rem}a{color:inherit}
+.wrap{max-width:1160px;margin:auto;padding:0 1.5rem}
+.btn{display:inline-block;background:var(--blau);color:#fff;text-decoration:none;padding:.9rem 1.8rem;border-radius:999px;font-weight:600;transition:background .2s}.btn:hover{background:var(--blau2)}
+.btn.hell{background:#fff;color:var(--blau)}.btn.hell:hover{background:var(--hell)}
+header#kopf{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem 1.5rem;background:#fff;box-shadow:0 1px 0 var(--linie)}
+header img{height:34px;width:auto;display:block}
+nav{display:flex;gap:1.6rem}nav a{color:var(--tinte);text-decoration:none;font-weight:500;font-size:.98rem}nav a:hover{color:var(--blau)}
+.tel{background:var(--blau);color:#fff;padding:.55rem 1.2rem;border-radius:999px;text-decoration:none;font-weight:600;white-space:nowrap}
+#burger{display:none;background:none;border:0;color:var(--tinte);font-size:1.8rem;cursor:pointer}
+@media(max-width:980px){nav{position:fixed;inset:58px 0 auto 0;background:#fff;box-shadow:0 8px 18px rgba(0,0,0,.12);flex-direction:column;padding:1.5rem;display:none}nav.offen{display:flex}#burger{display:block}.tel{margin-left:auto}}
+@media(max-width:480px){header img{height:26px}.tel{padding:.5rem .9rem;font-size:.9rem}}
+.seq-wrap{height:400vh;position:relative}
+.seq-stick{position:sticky;top:0;height:100vh;overflow:hidden;background:#1b130d}
+.seq-stick canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.seq-shade{position:absolute;inset:0 0 auto 0;height:50%;pointer-events:none;background:linear-gradient(180deg,rgba(20,14,10,.75) 0%,rgba(20,14,10,0) 100%)}
+.seq-texts{position:absolute;inset:0;display:flex;justify-content:center;align-items:flex-start;padding:6rem 1.25rem 0;pointer-events:none}
+.seq-line{position:absolute;max-width:50rem;text-align:center;color:#fff;opacity:0;font-weight:700;line-height:1.15;font-size:clamp(1.8rem,4.4vw,3.2rem);text-shadow:0 2px 18px rgba(0,0,0,.5);transform:translateY(12px);will-change:opacity,transform}
+.seq-line.seq-h1{font-size:clamp(1.45rem,3.3vw,2.6rem);max-width:54rem}
+@media(max-aspect-ratio:1/1){.seq-shade{display:none}.seq-texts{padding-top:5.2rem}}
+@media(prefers-reduced-motion:reduce){.seq-wrap{height:100vh}}
+.seq-cta{position:absolute;left:0;right:0;bottom:2.2rem;display:flex;justify-content:center;pointer-events:none}.seq-cta a{pointer-events:auto}
+.trust{background:var(--blau);color:#fff}.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding-top:1.7rem;padding-bottom:1.7rem;text-align:center}
+.trust b{display:block;font-size:1.25rem}.trust span{font-size:.92rem;opacity:.85}
+@media(max-width:760px){.trust .wrap{grid-template-columns:1fr 1fr}}
+section.s{padding:5.5rem 0}.hell{background:var(--hell)}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}.zwei.um .bild{order:2}
+.zwei h2{margin-bottom:1.2rem}.bild img{width:100%;height:auto;display:block;border-radius:16px}
+@media(max-width:860px){.zwei{grid-template-columns:1fr;gap:2rem}.zwei.um .bild{order:0}}
+.zwei+.zwei{margin-top:5rem}
+.liste{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 0;padding:0;list-style:none}.liste li{background:#fff;border:1px solid var(--linie);border-radius:999px;padding:.35rem 1rem;font-size:.95rem}
+.weitere{margin-top:4rem;padding-top:2rem;border-top:1px solid var(--linie)}.weitere h3{margin-bottom:1rem}
+.vier{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2.5rem}
+.karte{background:#fff;border:1px solid var(--linie);border-radius:16px;padding:1.6rem}.karte h3{margin-bottom:.5rem;font-size:1.1rem}.karte p{margin:0;font-size:.97rem}
+@media(max-width:1000px){.vier{grid-template-columns:1fr 1fr}}@media(max-width:560px){.vier{grid-template-columns:1fr}}
+.drei{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.5rem}.drei figure{margin:0}.drei img{width:100%;height:auto;display:block;border-radius:16px}.drei figcaption{margin-top:.7rem;font-size:.95rem}
+@media(max-width:860px){.drei{grid-template-columns:1fr}}
+.cta{background:var(--blau);color:#fff;text-align:center}.cta h2{color:#fff}.cta p{color:rgba(255,255,255,.88);max-width:36rem;margin:1rem auto 1.8rem}
+.cta .nr{display:block;font-size:2rem;font-weight:700;color:#fff;text-decoration:none;margin-bottom:1.4rem}
+details{border-bottom:1px solid var(--linie);padding:1.1rem 0}summary{cursor:pointer;font-weight:600;font-size:1.1rem;color:var(--tinte);list-style:none;display:flex;justify-content:space-between;gap:1rem}summary::after{content:"+";color:var(--blau);font-size:1.5rem;line-height:1}details[open] summary::after{content:"\2212"}summary::-webkit-details-marker{display:none}details p{margin:.8rem 0 0}
+.kontakt{display:grid;grid-template-columns:1fr 1fr;gap:4rem}.kontakt h3{font-size:1rem;color:var(--blau);margin:1.3rem 0 .2rem}.kontakt a{text-decoration:none}
+.filialen{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:.5rem}.filialen p{font-size:.95rem;margin:0}
+.nr{font-size:2rem;font-weight:700;color:var(--tinte)}
+form{display:grid;gap:.8rem;align-content:start}input,textarea{font:inherit;padding:.8rem 1rem;border-radius:12px;border:1px solid var(--linie);background:#fff;color:var(--tinte)}textarea{min-height:130px}
+@media(max-width:860px){.kontakt{grid-template-columns:1fr;gap:2.5rem}.filialen{grid-template-columns:1fr}}
+footer{background:var(--tinte);color:rgba(255,255,255,.7);padding:2rem 0;font-size:.9rem}
+section[id]{scroll-margin-top:60px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}.reveal.da{opacity:1;transform:none}
+.sticky-tel{display:none}@media(max-width:700px){.sticky-tel{display:block;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--blau);color:#fff;text-align:center;padding:.9rem;text-decoration:none;font-weight:600}footer{padding-bottom:4.5rem}.seq-cta{display:none}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style></head><body>
+<header id="kopf"><a href="#" aria-label="Sanitätshaus Burg GmbH, Startseite"><img src="img/logo-sanitaetshaus-burg.png" alt="Logo Sanitätshaus Burg GmbH" width="504" height="60"></a>
+<nav id="menue"><a href="#leistungen">Leistungen</a><a href="#warum">Service</a><a href="#filialen">Filialen</a><a href="#ueberuns">Über uns</a><a href="#faq">Fragen</a><a href="#kontakt">Kontakt</a></nav>
+<a class="tel" href="tel:+493921976770">03921 97677-0</a><button id="burger" aria-label="Menü">&#9776;</button></header>
+
+<section id="top" aria-label="Scroll-Animation: Eine Hand legt sich unterstützend auf eine andere Hand">
+  <div class="seq-wrap" id="seqWrap"><div class="seq-stick">
+    <canvas id="seqCanvas" role="img" aria-label="Eine junge Hand legt sich unterstützend auf die Hand eines älteren Menschen"></canvas>
+    <noscript><img src="sequenz/d/121.jpg" alt="Zwei Hände aufeinander" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></noscript>
+    <div class="seq-shade"></div>
+    <div class="seq-texts">
+      <h1 class="seq-line seq-h1" data-in="0" data-out="0.25">Im Alltag eingeschränkt? Hilfsmittel, Pflegeberatung und Service vom Sanitätshaus in Burg</h1>
+      <p class="seq-line" data-in="0.42" data-out="0.7">Genau in diesen Momenten möchten wir Ihnen zur Seite stehen.</p>
+      <p class="seq-line" data-in="0.88" data-out="2">Gemeinsam finden wir Wege zu einem selbstbestimmten Leben.</p>
+    </div>
+    <div class="seq-cta"><a class="btn" href="tel:+493921976770">Jetzt anrufen: 03921 97677-0</a></div>
+  </div></div>
+</section>
+
+<div class="trust"><div class="wrap"><div><b>Seit 2003</b><span>Sanitätshaus in Burg</span></div><div><b>24 Stunden Notdienst</b><span>0173 636 97 72</span></div><div><b>Beratung zu Hause</b><span>wenn Sie nicht zu uns kommen können</span></div><div><b>Leonardo Award</b><span>Sanitätshaus und Reha-Fachhandel</span></div></div></div>
+
+<section class="s" id="leistungen"><div class="wrap">
+ <div class="reveal" style="margin-bottom:3.5rem;max-width:46rem"><h2>Hilfsmittel und Beratung für Burg und das Jerichower Land</h2><p>Körperliche Einschränkungen erschweren den Alltag und lassen manches plötzlich unmöglich erscheinen. Wir begleiten Sie fachkundig von der ersten Diagnose bis zur Anwendung Ihrer Hilfsmittel, in unseren Filialen oder bei Ihnen zu Hause.</p></div>
+ <div class="zwei"><div class="bild reveal"><img src="img/beratung-sanitaetshaus-burg.jpg" alt="Beratung im Sanitätshaus Burg: Mitarbeiterin misst bei einem Kunden den Blutdruck" width="940" height="450"></div>
+ <div class="reveal" data-d="1"><h2>Pflege zu Hause und Homecare</h2><p>Viele Menschen entscheiden sich dafür, Angehörige zu Hause zu pflegen. Dafür brauchen Sie zahlreiche medizinische Produkte und eine gründliche Beratung. Unser Bereich Homecare ist speziell auf die häusliche Pflege ausgelegt. Von der ersten Beratung über die Abwicklung mit der Pflegekasse bis zur Anleitung vor Ort begleiten wir Sie.</p>
+ <ul class="liste"><li>Pflegehilfsmittel</li><li>Alltagshilfen</li><li>Inkontinenzhilfsmittel</li><li>Badezimmerhilfen</li><li>Badewannenlifter und Gehhilfen</li></ul></div></div>
+ <div class="zwei um"><div class="bild reveal"><img src="img/rehatechnik-rollstuehle-burg.jpg" alt="Rollstühle der Reha-Technik im Sanitätshaus Burg in Burg" width="940" height="450"></div>
+ <div class="reveal" data-d="1"><h2>Reha-Technik und Orthopädietechnik</h2><p>Mit den richtigen Hilfsmitteln erhalten oder verbessern Sie Ihre Mobilität. Welche Produkte infrage kommen, entscheiden wir gemeinsam mit Ihnen, Ihrem Arzt und gegebenenfalls weiteren Fachkräften.</p><p>In der Orthopädietechnik reicht das Spektrum von Kompressionsbekleidung über stützende Orthesen bis zu Prothesen. Wir arbeiten eng mit Ihrem Orthopäden und gegebenenfalls Ihrer physiotherapeutischen Begleitung zusammen.</p></div></div>
+ <div class="zwei"><div class="bild reveal"><img src="img/vital-check-blutdruck-burg.jpg" alt="Blutdruckmessung beim Vital-Check im Sanitätshaus Burg" width="940" height="450"></div>
+ <div class="reveal" data-d="1"><h2>Medizintechnik und Vital-Check</h2><p>In der Medizintechnik setzen wir auf zuverlässige Geräte von namhaften Herstellern. Eine Einweisung in das Produkt ist für uns selbstverständlich.</p><p>Mehrmals im Jahr finden in unseren Filialen Aktionstage rund um die Gesundheit statt. Dort können Sie bestimmte Körperwerte wie den Blutdruck kostenfrei überprüfen lassen und erhalten Ratschläge von unseren Fachkräften.</p></div></div>
+ <div class="weitere reveal"><h3>Außerdem bei uns</h3><ul class="liste" style="margin-top:0"><li>Enterale Ernährung mit Schulungen</li><li>Wundversorgung</li><li>Lieferservice</li><li>Beratung zu Hause</li><li>Onlineshop für Hilfsmittel</li></ul></div>
+</div></section>
+
+<section class="s hell" id="warum"><div class="wrap"><div class="reveal"><h2>Warum Sanitätshaus Burg</h2></div>
+ <div class="vier">
+ <div class="karte reveal"><h3>Wir kommen zu Ihnen</h3><p>Wenn Sie nicht zu uns kommen können, beraten wir Sie bei Ihnen zu Hause und liefern Ihre Hilfsmittel.</p></div>
+ <div class="karte reveal" data-d="1"><h3>Kostenabwicklung übernehmen wir</h3><p>Gern übernehmen wir die Abwicklung mit Ihrer Krankenkasse und stellen bei Bedarf Verordnungsanträge an Ihren Arzt.</p></div>
+ <div class="karte reveal" data-d="2"><h3>Auch nach dem Kauf für Sie da</h3><p>Bei Fragen und Problemen sind wir für Sie da, auch wenn der Kauf Ihres Hilfsmittels schon eine Weile zurückliegt.</p></div>
+ <div class="karte reveal" data-d="3"><h3>24 Stunden Notdienst</h3><p>Bei Notfällen außerhalb unserer Geschäftszeiten erreichen Sie uns unter 0173 636 97 72.</p></div></div>
+ <div class="zwei" style="margin-top:4rem"><div class="reveal"><h2>Lieferung bis nach Hause</h2><p>Schwere medizinische Geräte liefern wir Ihnen selbstverständlich nach Hause und gehen mit Ihnen die Handhabung Schritt für Schritt durch. Für Hilfsmittel wie zur enteralen Ernährung bieten wir Schulungen von examinierten Fachkräften an.</p></div>
+ <div class="bild reveal" data-d="1"><img src="img/lager-lieferservice-burg.jpg" alt="Lager der Sanitätshaus Burg GmbH für den Lieferservice von Hilfsmitteln in Burg" width="940" height="450"></div></div>
+</div></section>
+
+<section class="s" id="filialen"><div class="wrap"><div class="reveal" style="max-width:44rem"><h2>Besuchen Sie uns in Burg und Genthin</h2><p>Kommen Sie gern vorbei, wir beraten Sie in unseren Filialen. Die Verwaltung und Logistikzentrale finden Sie am Ahornweg in Burg.</p></div>
+ <div class="drei">
+ <figure class="reveal"><img src="img/filiale-burg-friedenstrasse.jpg" alt="Filiale des Sanitätshauses Burg in der Friedenstraße in Burg" width="940" height="450"><figcaption>Filiale Burg, Friedenstraße 51</figcaption></figure>
+ <figure class="reveal" data-d="1"><img src="img/filiale-burg-innenraum.jpg" alt="Verkaufsraum mit Hilfsmitteln im Sanitätshaus Burg in Burg" width="940" height="450"><figcaption>Im Verkaufsraum finden Sie Hilfsmittel und Beratung</figcaption></figure>
+ <figure class="reveal" data-d="2"><img src="img/zentrale-burg-ahornweg.jpg" alt="Verwaltung und Logistikzentrale der Sanitätshaus Burg GmbH am Ahornweg in Burg" width="940" height="450"><figcaption>Verwaltung und Logistikzentrale, Ahornweg 5</figcaption></figure></div></div></section>
+
+<section class="s cta"><div class="wrap reveal"><h2>Sprechen Sie uns einfach an</h2><p>Nehmen Sie am besten gleich Kontakt zu uns auf. Wir finden gemeinsam die Lösung, die Ihren Alltag erleichtert.</p><a class="nr" href="tel:+493921976770">03921 97677-0</a><a class="btn hell" href="#kontakt">Zum Kontakt</a></div></section>
+
+<section class="s" id="ueberuns"><div class="wrap zwei"><div class="bild reveal"><img src="img/team-sanitaetshaus-burg.jpg" alt="Zwei Mitarbeiterinnen des Sanitätshauses Burg in Burg bei einem Elektromobil" width="940" height="450"></div>
+ <div class="reveal" data-d="1"><h2>Wir sind das Sanitätshaus Burg</h2><p>Im März 2003 eröffneten Christiane Schröfel und René Schröfel mit drei weiteren Mitarbeitern die Sanitätshaus Burg GmbH. Heute arbeiten bei uns Ladenmitarbeiter, Außendienstmitarbeiter und Innendienstmitarbeiter in Schwerpunktbereichen.</p>
+ <p>Im Bereich Homecare arbeiten examinierte Krankenpfleger und Altenpfleger. Einige Mitarbeiter sind zu Wundexperten, Stomafachkräften und Fachkräften für enterale Ernährung spezialisiert. Unsere Filialen werden von ausgebildetem Fachpersonal geführt.</p><a class="btn" href="#kontakt">Kontakt aufnehmen</a></div></div></section>
+
+<section class="s hell" id="faq"><div class="wrap" style="max-width:820px"><div class="reveal"><h2>Häufige Fragen</h2></div>
+<div class="reveal"><details><summary>Kommen Sie auch zu mir nach Hause?</summary><p>Ja. Wenn Sie nicht zu uns kommen können, kommen wir zu Ihnen. Wir beraten Sie je nach Bedarf in unseren Filialen oder direkt am Einsatzort. Schwere medizinische Geräte liefern wir nach Hause und gehen die Handhabung mit Ihnen Schritt für Schritt durch.</p></details>
+<details><summary>Übernehmen Sie die Abwicklung mit meiner Krankenkasse?</summary><p>Die passenden Produkte finden wir gemeinsam. Gern übernehmen wir dann die Kostenabwicklung mit Ihrer Krankenkasse und stellen bei Bedarf Verordnungsanträge an Ihren Arzt.</p></details>
+<details><summary>Was mache ich bei einem Notfall außerhalb Ihrer Öffnungszeiten?</summary><p>Bei Notfällen außerhalb der Geschäftszeiten erreichen Sie unseren 24 Stunden Notdienst unter 0173 636 97 72.</p></details>
+<details><summary>Bieten Sie Schulungen für Hilfsmittel an?</summary><p>Ja. Für spezielle Hilfsmittel, etwa zur enteralen Ernährung, bieten wir Schulungen von examinierten Fachkräften an, damit Sie einen sicheren Umgang damit erlernen.</p></details>
+<details><summary>Was ist ein Vital-Check?</summary><p>Beim Vital-Check werden Werte wie der Blutdruck ermittelt und ausgewertet. Mehrmals im Jahr finden dazu Aktionstage in unseren Filialen statt, an denen Sie bestimmte Körperwerte kostenfrei prüfen lassen können.</p></details></div></div></section>
+
+<section class="s" id="kontakt"><div class="wrap kontakt"><div class="reveal"><h2>So erreichen Sie uns</h2><p>Rufen Sie an oder besuchen Sie eine unserer Filialen.</p>
+<h3>Telefon Zentrale</h3><a class="nr" href="tel:+493921976770">03921 97677-0</a><h3>24 Stunden Notdienst</h3><a href="tel:+491736369772">0173 636 97 72</a><h3>E-Mail</h3><a href="mailto:info@saniburg.de">info@saniburg.de</a>
+<h3>Verwaltung und Logistikzentrale</h3><p>Sanitätshaus Burg GmbH<br>Ahornweg 5<br>39288 Burg</p>
+<div class="filialen"><div><h3>Filiale Burg</h3><p>Friedenstraße 51, 39288 Burg<br>Tel. <a href="tel:+493921636440">03921 636440</a><br>Mo, Mi, Fr 8:00 bis 12:30 und 13:00 bis 15:00<br>Di 8:00 bis 12:30 und 13:00 bis 18:00<br>Do 8:00 bis 12:30 und 13:00 bis 17:00</p></div>
+<div><h3>Filiale Genthin</h3><p>Karower Straße 2b, 39307 Genthin<br>Tel. <a href="tel:+4939339489944">03933 948 99 44</a><br>Mo, Di, Do 8:00 bis 13:00 und 13:30 bis 18:00<br>Mi, Fr 8:00 bis 13:00 und 13:30 bis 14:00</p></div></div></div>
+<form class="reveal" data-d="1" onsubmit="return false"><input placeholder="Ihr Name" aria-label="Name"><input placeholder="Ihre E-Mail-Adresse" aria-label="E-Mail"><input placeholder="Ihre Telefonnummer" aria-label="Telefon"><textarea placeholder="Ihr Anliegen" aria-label="Anliegen"></textarea><button class="btn" style="border:0;cursor:pointer;font:inherit;font-weight:600">Nachricht senden</button><small style="opacity:.6">Entwurf: Das Formular ist noch nicht angebunden.</small></form></div></section>
+
+<footer><div class="wrap">© Sanitätshaus Burg GmbH · Geschäftsführerin Christiane Schröfel · Ahornweg 5 · 39288 Burg · Entwurf von Simeon Giesbrecht</div></footer>
+<a class="sticky-tel" href="tel:+493921976770">Jetzt anrufen: 03921 97677-0</a>
+<script>
+document.getElementById('burger').onclick=()=>document.getElementById('menue').classList.toggle('offen');
+document.querySelectorAll('#menue a').forEach(a=>a.onclick=()=>document.getElementById('menue').classList.remove('offen'));
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('da');io.unobserve(x.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+<script>  // Hände-Sequenz: 121 Einzelbilder, Hand legt sich auf Hand, ein Abschnitt
+  // Flüssig durch: geglätteten Scroll-Fortschritt, Überblenden zwischen Nachbarbildern, vorab dekodierte Bilder
+  (function () {
+    const wrap = document.getElementById('seqWrap');
+    const canvas = document.getElementById('seqCanvas');
+    const ctx = canvas.getContext('2d', { alpha: false });
+    const lines = [...wrap.querySelectorAll('.seq-line')];
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const COUNT = 121, B = 0;                        // ein Abschnitt, kein Zwischenstand
+    const dir = window.innerWidth < 768 ? 'sequenz/m/' : 'sequenz/d/';
+    const src = (i) => dir + String(i + 1).padStart(3, '0') + '.jpg';
+    const frames = new Array(COUNT);                // fertig dekodierte Bilder (ImageBitmap oder Image)
+    let target = reduce ? 1 : 0, shown = target, lastDrawn = -1, running = false;
+    let layout = null;
+
+    // Scroll-Fortschritt auf Bildposition (mit Nachkommastelle): Standbild A, Übergang 1, Standbild B, Übergang 2, Standbild C
+    function frameFor(p) {
+      if (p < 0.08) return 0;
+      if (p < 0.92) return ((p - 0.08) / 0.84) * (COUNT - 1);
+      return COUNT - 1;
+    }
+
+    function size() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      canvas.width = Math.round(canvas.clientWidth * dpr);
+      canvas.height = Math.round(canvas.clientHeight * dpr);
+      layout = null; lastDrawn = -1; paint();
+    }
+
+    function computeLayout(img) {
+      const cw = canvas.width, ch = canvas.height, ir = img.width / img.height;
+      let w, h;
+      if (cw / ch >= 1) {                            // Querformat: Bild füllt die Fläche
+        if (cw / ch > ir) { w = cw; h = cw / ir; } else { h = ch; w = ch * ir; }
+      } else {                                        // Hochformat: Bild etwas größer als die Breite, Ränder leicht angeschnitten
+        w = cw * 1.45; h = w / ir;
+      }
+      const y = cw / ch >= 1 ? (ch - h) / 2 : Math.max((ch - h) / 2, ch * 0.22);
+      return { x: (cw - w) / 2, y, w, h, cw, ch };
+    }
+
+    // nächstes bereits fertiges Bild an oder unter Index i
+    function ready(i) { while (i > 0 && !frames[i]) i--; return frames[i] ? i : -1; }
+
+    function paint() {
+      const f = frameFor(shown);
+      const base = Math.floor(f), t = f - base;
+      const a = ready(base);
+      if (a < 0) return;
+      const key = a + (frames[base + 1] && a === base ? t : 0);
+      if (Math.abs(key - lastDrawn) < 0.002) return;
+      const L = layout || (layout = computeLayout(frames[a]));
+      if (L.w < L.cw || L.h < L.ch) { ctx.fillStyle = '#1b130d'; ctx.fillRect(0, 0, L.cw, L.ch); }
+      ctx.globalAlpha = 1;
+      ctx.drawImage(frames[a], L.x, L.y, L.w, L.h);
+      if (a === base && t > 0.01 && frames[base + 1]) {   // weiches Überblenden zum nächsten Bild
+        ctx.globalAlpha = t;
+        ctx.drawImage(frames[base + 1], L.x, L.y, L.w, L.h);
+        ctx.globalAlpha = 1;
+      }
+      lastDrawn = key;
+    }
+
+    function texts() {
+      lines.forEach((el) => {
+        const a = +el.dataset.in, b = +el.dataset.out, f = 0.06;
+        let o = Math.min(1, (shown - a) / f + (a === 0 ? 1 : 0), (b - shown) / f);
+        o = Math.max(0, Math.min(1, o));
+        if (el._o !== o) {
+          el._o = o;
+          el.style.opacity = o.toFixed(3);
+          el.style.transform = 'translate3d(0,' + ((1 - o) * 12).toFixed(1) + 'px,0)';
+        }
+      });
+    }
+
+    function readTarget() {
+      if (reduce) return;
+      const rect = wrap.getBoundingClientRect();
+      const total = wrap.offsetHeight - window.innerHeight;
+      target = Math.min(1, Math.max(0, -rect.top / total));
+    }
+
+    // rAF-Schleife: der angezeigte Fortschritt gleitet dem Scroll-Fortschritt weich hinterher
+    function loop() {
+      const d = target - shown;
+      shown = Math.abs(d) < 0.0004 ? target : shown + d * 0.14;
+      paint(); texts();
+      if (shown !== target) requestAnimationFrame(loop); else running = false;
+    }
+    function kick() { readTarget(); if (!running) { running = true; requestAnimationFrame(loop); } }
+
+    // Laden und dekodieren: zuerst Start-, Mittel- und Endbild, dann der Rest der Reihe nach
+    const order = [0, B, COUNT - 1];
+    for (let i = 1; i < COUNT; i++) if (i !== B && i !== COUNT - 1) order.push(i);
+    if (reduce) order.splice(0, order.length, COUNT - 1);
+    let next = 0;
+    function loadOne() {
+      if (next >= order.length) return;
+      const i = order[next++];
+      const img = new Image();
+      img.src = src(i);
+      const done = (bmp) => {
+        frames[i] = bmp;
+        if (reduce) { frames.fill(bmp); }
+        lastDrawn = -1; paint(); texts();
+        loadOne();
+      };
+      img.decode()
+        .then(() => (window.createImageBitmap ? createImageBitmap(img) : img))
+        .then(done, () => done(img));
+    }
+    for (let k = 0; k < 6; k++) loadOne();          // sechs Bilder gleichzeitig laden
+
+    window.addEventListener('scroll', kick, { passive: true });
+    window.addEventListener('resize', () => { size(); kick(); });
+    size(); readTarget(); shown = target; paint(); texts();
+  })();
+</script>
+</body></html>
